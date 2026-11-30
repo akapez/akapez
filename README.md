@@ -1,15 +1,15 @@
 ### Languages and Tools:
 
-<img align="left" alt="javascript" height="32" width="32" src="https://cdn.simpleicons.org/javascript" />
-<img align="left" alt="typescript" height="32" width="32" src="https://cdn.simpleicons.org/typescript" />
-<img align="left" alt="swift" height="32" width="32" src="https://cdn.simpleicons.org/swift" />
-<img align="left" alt="react" height="32" width="32" src="https://cdn.simpleicons.org/react" />
-<img align="left" alt="next" height="32" width="32" src="https://cdn.simpleicons.org/nextdotjs" />
-<img align="left" alt="expo" height="32" width="32" src="https://cdn.simpleicons.org/expo" />
-<img align="left" alt="jest" height="32" width="32" src="https://cdn.simpleicons.org/jest" />
-<img align="left" alt="firebase" height="32" width="32" src="https://cdn.simpleicons.org/firebase" />
-<img align="left" alt="redux" height="32" width="32" src="https://cdn.simpleicons.org/redux" />
-<img align="left" alt="webpack" height="32" width="32" src="https://cdn.simpleicons.org/webpack" />
-<img align="left" alt="storybook" height="32" width="32" src="https://cdn.simpleicons.org/storybook" />
-<img align="left" alt="nodejs" height="32" width="32" src="https://cdn.simpleicons.org/nodedotjs" />
-<img align="left" alt="nestjs" height="32" width="32" src="https://cdn.simpleicons.org/nestjs" />
+<img align="left" alt="javascript" src="https://cdn.simpleicons.org/javascript?size=24" />
+<img align="left" alt="typescript"  src="https://cdn.simpleicons.org/typescript?size=24" />
+<img align="left" alt="swift" src="https://cdn.simpleicons.org/swift?size=24" />
+<img align="left" alt="react" src="https://cdn.simpleicons.org/react?size=24" />
+<img align="left" alt="next" src="https://cdn.simpleicons.org/nextdotjs?size=24" />
+<img align="left" alt="expo" src="https://cdn.simpleicons.org/expo?size=24" />
+<img align="left" alt="jest" src="https://cdn.simpleicons.org/jest?size=24" />
+<img align="left" alt="firebase" src="https://cdn.simpleicons.org/firebase?size=24" />
+<img align="left" alt="redux" src="https://cdn.simpleicons.org/redux?size=24" />
+<img align="left" alt="webpack" src="https://cdn.simpleicons.org/webpack?size=24" />
+<img align="left" alt="storybook" src="https://cdn.simpleicons.org/storybook?size=24" />
+<img align="left" alt="nodejs" src="https://cdn.simpleicons.org/nodedotjs?size=24" />
+<img align="left" alt="nestjs" src="https://cdn.simpleicons.org/nestjs?size=24" />
